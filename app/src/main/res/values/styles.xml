@@ -1,0 +1,18 @@
+<resources>
+
+    <style name="Widget.Theme.Bb2.ButtonBar.Fullscreen" parent="">
+        <item name="android:background">@color/black_overlay</item>
+        <item name="android:buttonBarStyle">?android:attr/buttonBarStyle</item>
+    </style>
+<!-- Rounded corners style (used for header) -->
+<style name="RoundedCorners">
+    <item name="cornerFamily">rounded</item>
+    <item name="cornerSize">16dp</item> <!-- Adjust the corner radius as needed -->
+</style>
+
+<!-- Circular corners style (used for profile picture) -->
+<style name="CircularCorners">
+    <item name="cornerFamily">rounded</item>
+    <item name="cornerSize">50%</item> <!-- This will make it a circle -->
+</style>
+</resources>

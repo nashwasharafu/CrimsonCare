@@ -1,0 +1,58 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/antiflashwhite"
+    tools:context=".MainActivity">
+
+    <!-- Logo Image -->
+
+    <!-- Tagline Text -->
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="431dp"
+        android:layout_height="344dp"
+        app:srcCompat="@drawable/bbc" />
+
+    <TextView
+        android:id="@+id/taglineTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Effortless Giving, Endless Impact."
+        android:textAlignment="center"
+        android:textColor="@color/slateblue"
+        android:textSize="18sp" />
+
+
+    <!-- Sign Up Button -->
+    <Button
+        android:id="@+id/signUpButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Sign up"
+        android:textColor="@color/gwhite"
+        android:background="@drawable/rounded_button"
+        android:padding="16dp"
+        />
+
+
+    <!-- Login Text -->
+    <TextView
+        android:id="@+id/loginTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="I have an account"
+        android:textAlignment="center"
+        android:textColor="@color/slateblue"
+        android:textSize="16sp" />
+
+
+</LinearLayout>

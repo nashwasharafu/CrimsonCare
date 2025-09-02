@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Crimson Care</string>
+
+    <!-- Login Activity -->
+    <string name="login_text">Sign In</string>
+    <string name="login_instruction">Please sign in to your account first</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in_button_text">Sign In</string>
+
+    <!-- Sign Up Activity -->
+    <string name="sign_up_title">Create an account</string>
+    <string name="sign_up_welcome">Welcome! Please enter your details.</string>
+    <string name="name_hint">Enter your name</string>
+    <string name="age_hint">Enter your age</string>
+    <string name="gender_hint">Enter your gender</string>
+    <string name="weight_hint">Enter your weight</string>
+    <string name="blood_type_hint">Enter your blood type</string>
+    <string name="phone_number_hint">Enter your phone number</string>
+    <string name="address_hint">Enter your address</string>
+    <string name="email_sign_up_hint">Enter your email</string>
+    <string name="password_sign_up_hint">Enter your password</string>
+    <string name="password_hint_text">Must be at least 8 characters</string>
+    <string name="sign_up_button_text">Sign Up</string>
+
+    <!-- Welcome Text -->
+    <string name="welcome_message">Welcome to Crimson Care!</string>
+
+    <!-- Profile Information -->
+    <string name="profile_information">Profile Information</string>
+
+    <!-- Blood Donation Eligibility Form -->
+    <string name="blood_donation_eligibility_form">Blood Donation Eligibility Form</string>
+
+    <!-- Input Hints -->
+    <string name="select_date_of_birth">Select your date of birth</string>
+    <string name="gender">Gender</string>
+    <string name="marital_status">Marital Status</string>
+    <string name="occupation">Enter your occupation</string>
+    <string name="current_home_address">Current Home Address</string>
+    <string name="state">Enter your state</string>
+    <string name="postcode">Enter your postcode</string>
+
+    <!-- Gender Options -->
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+
+    <!-- Marital Status Options -->
+    <string name="single">Single</string>
+    <string name="married">Married</string>
+    <string name="widowed_divorced">Widowed/Divorced</string>
+
+    <string name="blood_type">Blood Type</string>
+    <string name="weight">Weight (kg)</string>
+
+
+    <!-- Button Labels -->
+    <string name="next">Next</string>
+    <string name="submit">Submit</string>
+    <string name="previous">Previous</string>
+    <string name="back">Back</string>
+
+    <!-- Additional Questions -->
+    <string name="additional_questions">Blood Donation Eligibility - Additional Questions</string>
+
+    <!-- Question Prompts -->
+    <string name="question1">Are you feeling healthy and well today?</string>
+    <string name="question2">Have you donated blood before?</string>
+    <string name="problem_donation">If yes, have you had any problem during or after the donation?</string>
+
+    <!-- Default Text for RadioButtons -->
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Health and Medication Questions -->
+    <string name="health_problem_question">Are you suffering from or have you ever suffered from any of the following health problems? (Jaundice, Hepatitis B or C, HIV, STDs/Syphilis, Malaria, Renal Diseases, Asthma)</string>
+    <string name="medication_question">In the past one week, have you taken any medication? (If yes, please specify)</string>
+    <string name="fever_cold_question">Suffered from fever, cold and/or cough?</string>
+    <string name="tattoo_piercing_question">Have you had any body piercing, tattooing, blood-letting / cupping?</string>
+    <string name="alcohol_question">In the past 24 hours, have you taken any alcoholic drink until you were drunk or intoxicated?</string>
+    <string name="birth_miscarriage_question">Have you given birth or had a miscarriage in the past 6 months?</string>
+    <string name="medication_question_header">In the past one week, have you taken any medication? (If yes, please specify)</string>
+    <string name="question_3">In the past one week, have you</string>
+
+    <!-- Donor Declaration -->
+    <string name="donor_declaration">DONOR DECLARATION AND CONSENT</string>
+    <string name="sign_here">Donors Signature</string>
+    <string name="date_hint">Date</string>
+    <string name="effortless_giving">Effortless Giving, Endless Impact.</string>
+    <string name="login_account">I have an account</string>
+    <string name="name">Name</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="age">Age</string>
+    <string name="address">Address</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="header_text">ATTENTION: IS YOUR BLOOD SAFE TO BE DONATED?</string>
+    <!-- Introductory Message -->
+    <string name="intro_message_1">Thank you for volunteering to donate your blood. The blood that you donate could help save lives.</string>
+    <string name="intro_message_2">We always strive to ensure that the blood given to patients is safe. All donated blood is tested for infections, but sometimes tests may not detect recent infections. Please read the information below before donating.</string>
+
+    <!-- Warning Box Title -->
+    <string name="warning_title">You are ASKED NOT TO DONATE BLOOD if you:</string>
+
+    <!-- Warning Message Content -->
+    <string name="warning_content">• Know or suspect you may have HIV, Hepatitis B or C, Syphilis, or other STDs\n• Lead or have led a lifestyle involving MULTIPLE SEXUAL PARTNERS\n• Are a man who has had intercourse with another man (HOMOSEXUAL/BISEXUAL)\n• Have had intercourse with a commercial sex worker\n• Have taken illegal drugs intravenously\n• Have had intercourse with anyone from the above group</string>
+
+    <!-- Footer Note -->
+    <string name="footer_note">SAFE BLOOD BEGINS WITH ME</string>
+
+    <!-- Image Description -->
+    <string name="image_description">Blood donation awareness image</string>
+    <string name="donate_blood_save_lives_from_home">Donate Blood, Save Lives from Home</string>
+
+    <string name="profile_image">Profile Image</string>
+    <string name="email_label">Email Address</string>
+    <string name="password_label">Password</string>
+    <string name="update_button_text">Update Profile</string>
+
+</resources>
+

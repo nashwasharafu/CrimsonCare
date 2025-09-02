@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_400">#BF9BA3</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gwhite">#F1F5FD</color>
+    <color name="skyblue">#85C5E1</color>
+    <color name="blush">#F6E3E6</color>
+    <color name="lavender"> #BBACE3</color>
+    <color name="almond"> #F8DEC7</color>
+    <color name="stateblue"> #6A6CAF</color>
+    <color name="grey"> #A5A1BC</color>
+    <color name="ll"> #D1C8F0</color>
+    <color name="yellow">#FFE704</color>
+    <color name="antiflashwhite"> #F4F7F9</color>
+    <color name="light_blue_900">#01579B</color>
+    <color name="light_blue_A400">#00B0FF</color>
+    <color name="black_overlay">#80000000</color>
+    <color name="slateblue">#6A5ACD</color>
+
+
+
+
+</resources>

@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Dark Mode -->
+    <style name="Theme.Bb2" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Customize your dark theme here -->
+        <item name="colorPrimary">@color/lavender</item>
+        <item name="colorPrimaryVariant">@color/almond</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/skyblue</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="android:statusBarColor" tools:targetApi="lollipop">@color/stateblue</item>
+        <item name="android:navigationBarColor" tools:targetApi="lollipop">@color/black</item>
+
+        <!-- Background color for dark mode -->
+        <item name="android:windowBackground">@color/antiflashwhite</item>
+    </style>
+</resources>

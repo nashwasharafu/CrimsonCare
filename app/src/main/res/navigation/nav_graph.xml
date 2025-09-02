@@ -1,0 +1,95 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.bb2.HomeFragment"
+        android:label="HomeFragment"
+        tools:layout="@layout/fragment_home">
+        <!-- Action to navigate from HomeFragment to ProfileFragment -->
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <!-- Action to navigate from HomeFragment to AttentionFragment -->
+        <action
+            android:id="@+id/action_homeFragment_to_attentionFragment"
+            app:destination="@id/attentionFragment" />
+    </fragment>
+
+    <!-- Profile Fragment -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.bb2.ProfileFragment"
+        android:label="ProfileFragment"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- Help Fragment -->
+    <fragment
+        android:id="@+id/helpFragment"
+        android:name="com.example.bb2.HelpFragment"
+        android:label="HelpFragment"
+        tools:layout="@layout/fragment_help" />
+
+    <!-- Attention Fragment -->
+    <fragment
+        android:id="@+id/attentionFragment"
+        android:name="com.example.bb2.AttentionFragment"
+        android:label="AttentionFragment"
+        tools:layout="@layout/fragment_attention">
+        <action
+            android:id="@+id/action_attentionFragment_to_step1Fragment"
+            app:destination="@id/step1Fragment" />
+    </fragment>
+
+    <!-- Step 1 Fragment -->
+    <fragment
+        android:id="@+id/step1Fragment"
+        android:name="com.example.bb2.Step1Fragment"
+        android:label="Step1Fragment"
+        tools:layout="@layout/fragment_step1">
+        <action
+            android:id="@+id/action_step1Fragment_to_step2Fragment"
+            app:destination="@id/step2Fragment" />
+    </fragment>
+
+    <!-- Step 2 Fragment -->
+    <fragment
+        android:id="@+id/step2Fragment"
+        android:name="com.example.bb2.Step2Fragment"
+        android:label="Step2Fragment"
+        tools:layout="@layout/fragment_step2">
+        <action
+            android:id="@+id/action_step2Fragment_to_step3Fragment"
+            app:destination="@id/step3Fragment" />
+        <action
+            android:id="@+id/action_step2Fragment_to_step1Fragment"
+            app:destination="@id/step1Fragment" />
+    </fragment>
+
+    <!-- Step 3 Fragment -->
+    <fragment
+        android:id="@+id/step3Fragment"
+        android:name="com.example.bb2.Step3Fragment"
+        android:label="Step3Fragment"
+        tools:layout="@layout/fragment_step3">
+        <action
+            android:id="@+id/action_step3Fragment_to_step2Fragment"
+            app:destination="@id/step2Fragment" />
+        <!-- Add action to navigate to ScheduleFragment -->
+        <action
+            android:id="@+id/action_step3Fragment_to_scheduleFragment"
+            app:destination="@id/scheduleFragment" />
+    </fragment>
+
+    <!-- Schedule Fragment -->
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.example.bb2.ScheduleFragment"
+        android:label="ScheduleFragment"
+        tools:layout="@layout/fragment_schedule" />
+
+</navigation>

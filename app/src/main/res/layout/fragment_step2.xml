@@ -1,0 +1,298 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp"
+    android:background="@color/almond"> <!-- Almond background color for the page -->
+
+    <!-- Main container -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- LinearLayout for content -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:background="@color/gwhite"
+            android:padding="16dp">
+
+            <!-- Heading Section -->
+            <TextView
+                android:id="@+id/tvHeading2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Blood Donation Eligibility - Additional Questions"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Question 1 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Are you feeling healthy and well today?"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp" />
+            <RadioGroup
+                android:id="@+id/rgQuestion1"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesQ1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+
+            <!-- Question 2 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Have you donated blood before?"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+            <RadioGroup
+                android:id="@+id/rgQuestion2"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesQ2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/tvDonationProblem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="If yes, have you had any problem during or after the donation?"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+            <RadioGroup
+                android:id="@+id/rgDonationProblem"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone">
+                <RadioButton
+                    android:id="@+id/rbYesDonationProblem"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+            <EditText
+                android:id="@+id/etSpecifyDonationProblem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="If yes, Did face any issues during your previous donation(specify here)."
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+
+            <!-- Question 3 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In the past one week, have you"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+
+            <!-- Question 3a -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Taken any medication? (If yes, please specify)" />
+            <RadioGroup
+                android:id="@+id/rgMedication"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesMedication"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+            <EditText
+                android:id="@+id/etSpecifyMedication"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Please specify medication"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+
+            <!-- Question 3b -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Suffered from fever, cold and/or cough?" />
+            <RadioGroup
+                android:id="@+id/rgFeverCold"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesFeverCold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+
+            <!-- Question 4 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Are you suffering from or have you ever suffered from any of the following health problems?"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="(Jaundice, Hepatitis B or C, HIV, STDs/Syphilis, Malaria, Renal Diseases, Asthma)"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+            <RadioGroup
+                android:id="@+id/rgHealthProblems"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesHealthProblems"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+            <EditText
+                android:id="@+id/etSpecifyHealthProblem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="If yes, please specify"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+
+            <!-- Question 5 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Have you had any body piercing, tattooing, blood-letting / cupping?"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+            <RadioGroup
+                android:id="@+id/rgTattooPiercing"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesTattooPiercing"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+
+            <!-- Question 6 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In the past 24 hours, have you taken any alcoholic drink until you were drunk or intoxicated?"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+            <RadioGroup
+                android:id="@+id/rgAlcohol"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesAlcohol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+
+            <!-- Question 7 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Are you pregnant or breastfeeding?"
+                android:textSize="16sp"
+                android:layout_marginTop="16dp" />
+            <RadioGroup
+                android:id="@+id/rgPregnantBreastfeeding"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <RadioButton
+                    android:id="@+id/rbYesPregnantBreastfeeding"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yes" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No" />
+            </RadioGroup>
+
+            <!-- Navigation Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="end">
+                <Button
+                    android:id="@+id/btnBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Back"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="#FF64B0A0"/>
+                <Button
+                    android:id="@+id/btnNext"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Next"
+                    android:backgroundTint="#E2D1A1"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>
